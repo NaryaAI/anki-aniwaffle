@@ -1,0 +1,8 @@
+{
+  "api_key": "",
+  "voice": "builtin_voice_068",
+  "voice_name": "Kohana",
+  "model": "waffle:0.1-preview",
+  "source": "",
+  "target": ""
+}
